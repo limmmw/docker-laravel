@@ -11,7 +11,7 @@ Setting up Laravel in the local environment with Docker using the LEMP stack tha
 
 ## How to Install and Run the Project
 
-1. ``` git clone git@github.com:hanieas/Docker-Laravel.git ```
+1. ``` git clone https://github.com/limmmw/docker-laravel.git ```
 2. ``` docker-compose exec app composer install ```
 3. Copy ```.env.example``` to ```.env```
 4. ```docker-compose build```
@@ -38,13 +38,3 @@ Setting up Laravel in the local environment with Docker using the LEMP stack tha
 
 1. ```cd src```
 2. ```docker-compose exec app php artisan {your command}``` 
-
-## Medium
-
-https://medium.com/@hanieasemi/setting-up-a-laravel-local-environment-with-docker-7541ae170daf
-
-## YouTube 
-
-https://www.youtube.com/watch?v=6ANYowpB910
-
-https://www.youtube.com/watch?v=gZfCAIGsz_o
